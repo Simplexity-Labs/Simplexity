@@ -1,0 +1,93 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2.3 Shipping Label </title>
+  </head>
+  <body>
+    
+
+  <script>
+
+    // Version A: single quotes, with \n and escape characters where they're needed.
+    // I will use one alert but with escape characters.
+
+    alert('SIMPLEXITY SHIPPING LABEL\nJohn Doe\n742 Evergreen Terrace\nSpringfield, United States\nCustomer\'s note: "Leave at the front door"\nSIM-2026-' + (1000+24));
+
+
+    // Version B: backticks, with real line breaks and ${}. 
+   
+    alert(`SIMPLEXITY SHIPPING LABEL
+John Doe
+742 Evergreen Terrace 
+Springfield, United States 
+Customer's note: "Leave at the front door"
+SIM-2026-${(1000+24)}`);
+  
+
+    /*
+
+Goal: show a shipping label for a package in one alert, with these lines:
+
+SIMPLEXITY SHIPPING LABEL
+The customer's name - John Doe
+Street address - 742 Evergreen Terrace
+City and country - Springfield, United States
+A note from the customer that has both an apostrophe and double quotes in it, such as: Customer's note: "Leave at the front door"
+
+A tracking code that starts with SIM-, then the year 2026, then a dash, then an order number. The order number must be calculated: 1000 plus the number of items, which is 24. Don't type the final number.
+
+
+
+
+Rules:
+
+Build the label two ways, in the same file, one after the other:
+Version A: single quotes, with \n and escape characters where they're needed.
+Version B: backticks, with real line breaks and ${}.
+Both versions must show exactly the same text.
+Use only what you've learned so far.
+I did one file only so that its not hard for me
+
+
+Think about:
+
+Which lines in Version A need a backslash, and which kind of backslash?
+- \n for new line and \' for the customer's note but if I use double quotes its \n and \" at the leave at the front door
+
+In the tracking code, the order number is 1000 + 24. What happens if you forget the brackets? Test it, and write what you see.
+-if you forgot the brackets the number will turn to string because as I remember string + number = string to string (type coercion). It will become 100024
+
+Which version was easier to write, and which was easier to read? Write your answer in a comment.
+- everything was easier to write once I understand but base on the given the template strings for me is easy to use and read.
+
+
+Reviewed after a long time of not consistent.
+What I have learned is from javascript basics, numbers and math and strings.
+JavaScript Basics
+alert()
+document.body.innerHTML = '';
+
+Numbers and math
+order of precedence
+math equations
+Math.round()
+Math.floor()
+Math.ceil()
+type coercion - automatically convert
+type conversion - manually convert String() , Number()
+
+Strings
+single quote
+double quote
+template strings (backticks)
+escape characters
+interpolation and multi-line
+    */
+
+
+
+  </script>
+  </body>
+  </html>
