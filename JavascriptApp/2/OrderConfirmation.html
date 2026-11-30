@@ -1,0 +1,82 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 2.4 Order Confirmation </title>
+  </head>
+  <body>
+    
+
+  <script>
+
+    alert('Hi, John Doe! We\'ve received your order. Thank you.\nSticker pack: quantity \'3\' at $' + 495/100 + ' = $' + ('3' * 495)/100 + '\nMug: quantity \'2\' at $' + 1490/100 + ' = $' + ('2' * 1490)/100 + '\nNotebook: quantity \'1\' at $' + 899/100 + ' = $' + ('1' * 899)/100 + '\nThe total line = $' + ((495* '3') + (1490* '2') + 899)/100 + '\nPROMO: \"WELCOME15" for 15% off = -$' + Math.round((((495 * '3') + (1490* '2') + 899) * (15/100) ))/100 + '\nshipping of $' + 550/100 + ' = $' + 550/100 + '\n8% tax on the discounted items plus shipping = $' +  (Math.round(((Math.round((495* '3') + (1490* '2') + 899 + 550) - Math.round(((495*'3') + (1490*'2') + 899) * 15/100)) * 8/100))/100) + '\nThe grand total: = $' + (Math.round( Math.round((495*'3') + (1490*'2') + 899 + 550) - Math.round(((495*'3') + (1490*'2') + 899) * 15/100) + ((Math.round( (495*'3') + (1490*'2') + 899 + 550) - Math.round(((495*'3') + (1490*'2') + 899) * 15/100)) * 8/100) ) / 100) + '\nThank you, come again!');
+  // testing document.body.innerHTML = Math.round(((Math.round((495*3) + (1490*2) + 899 + 550) - Math.round(((495*3) + (1490*2) + 899) * 15/100)) * 8/100))/100;
+  // testing alert(Math.round( Math.round((495*3) + (1490*2) + 899 + 550) - Math.round(((495*3) + (1490*2) + 899) * 15/100) + ((Math.round( (495*3) + (1490*2) + 899 + 550) - Math.round(((495*3) + (1490*2) + 899) * 15/100)) * 8/100) ) / 100);
+
+  alert(`Hi, John Doe! We've received your order. Thank you.
+Sticker pack: quantity '3' at $${495/100} = $${('3' * 495)/100}
+Mug: quantity '2' at $${1490/100} = $${('2' * 1490)/100}
+Notebook: quantity '1' at $${899/100} = $${('1' * 899)/100}
+The total line = $${((495* '3') + (1490* '2') + 899)/100}
+PROMO: "WELCOME15" for 15% off = -$${Math.round((((495 * '3') + (1490* '2') + 899) * (15/100) ))/100}
+shipping of $${550/100} = $${550/100}
+8% tax on the discounted items plus shipping = $${(Math.round(((Math.round((495* '3') + (1490* '2') + 899 + 550) - Math.round(((495*'3') + (1490*'2') + 899) * 15/100)) * 8/100))/100)} 
+The grand total = $${(Math.round( Math.round((495*'3') + (1490*'2') + 899 + 550) - Math.round(((495*'3') + (1490*'2') + 899) * 15/100) + ((Math.round( (495*'3') + (1490*'2') + 899 + 550) - Math.round(((495*'3') + (1490*'2') + 899) * 15/100)) * 8/100) ) / 100)} 
+Thank you, come again!`);
+ 
+    /*
+
+  
+    8% tax on the // discounted items plus shipping = $'
+
+Goal: show an order confirmation message in one alert, with these parts:
+
+a greeting with the customer's name, and a thank-you line that has an apostrophe in it
+three items, each with its name, quantity, unit price and line total:
+Sticker pack: quantity '3' at $4.95
+Mug: quantity '2' at $14.90
+Notebook: quantity '1' at $8.99
+a promo line that shows the code in double quotes, such as Promo "WELCOME15": -$..., which gives 15% off the items
+shipping of $5.50
+8% tax on the discounted items plus shipping
+the grand total
+a closing line on its own line
+
+Rules:
+
+No variables yet. Work in cents, and calculate every amount you show.
+Notice that the quantities are written as text ('3', '2', '1'). Handle that properly.
+Use backticks for the message. All lines must start at the left edge, with no trailing spaces.
+Round only where it's real money.
+
+Think about:
+
+Which values are text, and what does '3' * 495 do? What does '3' + 495 do?
+- string + number = string + string (3495)
+- string * number = number to number (1485)
+
+Which tool from your notes makes the quantity safe to use, and where should it go?
+- type coercion because its easy to calculate the string * number turn into number * number
+
+The discount, the shipping and the tax are the same ideas as your Bundle Order project. Which steps do you round?
+- You can math.round every decimals, also you need to math.round in the last calculation to get 55.18
+
+Challenge (optional): write the promo line a second time using concatenation instead of a template string, and compare the two.
+
+Write your steps in comments with - for your guess and = for what you confirmed. Send me the code and your explanation when you finish, or after you've been stuck for a while.
+
+
+
+
+
+
+
+
+    */
+
+
+
+  </script>
+  </body>
+  </html>
